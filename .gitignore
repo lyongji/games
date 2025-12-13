@@ -1,0 +1,5 @@
+
+bin/
+.nimcache/
+libs/glfw/*
+*.ini
