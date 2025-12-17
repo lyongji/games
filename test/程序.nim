@@ -5,7 +5,7 @@ import ../model/rlimgui/rlimgui
 import imguin/[cimgui, simple]
 import ../utils/fonticon/IconsFontAwesome6
 export IconsFontAwesome6
-import ../src/配置
+import ./配置
 
 proc main =
   # Initialization
